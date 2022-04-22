@@ -1,3 +1,15 @@
+### Week 3
+Several meetings were held this week in Epoka canteen also in google meeting. We have been discussing about the flow of work for each group member and in overall terms everything is going alright. At the beginning of the week our leader divided the tasks for every member.    
+   
+My task for this week was to create the Use Case Diagrams and to begin with some Activity Diagrams.    
+    
+Use Case Diagrams models the potential system from the perspective of interaction between users and the system. In total I created 4 Diagrams which were separated based on Actors of our software: Client, Admin, Economist, Guest. I have also to do the general use case diagram. I defined all the interactions they might have with the program derived from the ideas of other group members. Visual Paradigm Online was the platform that I used to draw these diagrams that are uploaded in the Diagrams folder under the UseCase folder.    
+   
+Also this week I did two Activity Diagrams showing the flow of control of the login and register options. Draw.io was the platform that I used to draw these diagrams that are uploaded in the Diagrams folder under the ActivityDiagrams folder.   
+   
+Every ambiguity and uncertainties I had, I discussed with my group members and everything was solved. I think that until now we are advancing. 
+
+***
 
 ### Week 2
 In this week's meeting we generally discussed about the frontend and backend languages that we are going to use which we decided to use PHP for the backend part and JavaScript, CSS, Html for the frontend part. All of us gave ideas about the project name and we decided to name it "ElectroSpaceX".  
@@ -15,7 +27,7 @@ Also on my research I found some advantages and disadvantages of this platform
 * Need for Access to the Internet
 * IT Security Issues   
    
-My work for this week also consisted in working on some first functional requirements of the project. In the WhatsApp application we decided to make three user interfaces which will be Admin, Client and Economist. The first functional requirements that I did are uploaded at the requirements folder as a first draft. 
+My work for this week also consisted in working on some first functional requirements of the project. In the WhatsApp application we decided to make three user interfaces which will be Admin, Client and Economist. The first functional requirements that I did are uploaded at the requirements folder as a first draft. This was all the work done for this week. 
 
 ***
 
