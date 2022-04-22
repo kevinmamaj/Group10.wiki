@@ -1,3 +1,24 @@
+
+### Week 2
+In this week's meeting we generally discussed about the frontend and backend languages that we are going to use which we decided to use PHP for the backend part and JavaScript, CSS, Html for the frontend part. All of us gave ideas about the project name and we decided to name it "ElectroSpaceX".  
+ 
+Then we had specific roles and designate responsibilities assigned by the group leader. My task was a researcher along with Gejsi, so I had to do the business research, but Mario will give us the most details about his business. What I did was doing a research of the problems that most of electronics shops have in Albania.   
+Also on my research I found some advantages and disadvantages of this platform
+> Advantages   
+* Customer is able to view anytime every detail about the product that he wants to buy and make the difference with the other products.
+* Every user has its own profile where he can save the favorites products
+* Cover all country -> E-Commerce gives business owner the platform to reach people from the comfort of their homes. 
+* Easier to manage
+> Disadvantages
+* Lack of Personal Touch
+* Product and Price Comparison with other shops. This forces businesses to compete on price and reduce their profit margin, reducing the quality of products.
+* Need for Access to the Internet
+* IT Security Issues   
+   
+My work for this week also consisted in working on some first functional requirements of the project. In the WhatsApp application we decided to make three user interfaces which will be Admin, Client and Economist. The first functional requirements that I did are uploaded at the requirements folder as a first draft. 
+
+***
+
 ### Week 1
 This week was the week that the groups were created and our first meeting was held. The first topic that we discussed was the selection of the leader of the group which we selected Kevin Mamaj as leader.   
 Then the next thing was to brainstorm a bit about the topic that we are going to work on this project.
@@ -6,6 +27,6 @@ The ideas that I gave as project topics were:
 * Ecommerce and management store
 * Online exam platform  
   
-The majority of us decided to do an electronics ecommerce and management store as a web application.   
-A whatsapp group and a Discord Channel was opened in order to make the communication much easier and to let us discuss about the details and meetings time.
+The majority of us decided to do an electronics ecommerce and management store as a web application which will solve problem about a electronic warehouse and shop which is in ownership of Mario’s family.  
+A WhatsApp group and a Discord Channel was opened in order to make the communication much easier and to let us discuss about the details and meetings time.
 This was all for the first week.
