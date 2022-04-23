@@ -1,11 +1,27 @@
 
 ***
+
+#### Week 3
+On the third week of the project we did several meetings, where we discussed about problems we might have in completing the assigned tasks. The leader divided the tasks that each member had to complete.
+
+My assignment for this week was to complete the non-functional requirements according to the document that the professor sent us. These requirements do not directly affect the components of the software, but they have a huge impact on the overall architecture of the system. They are divided into three main categories, such as product requirements, organizational requirements and external requirements. 
+
+***
+
+#### Week 2
+During the second week we made important decisions related to the progression of the project.
+* The web application will be developed using PHP scripting language as a back-end technology, JavaScript, Html and CSS as front-end technologies, and MySQL for the database.
+* We also made a discussion about the project's name and came into conclusion of naming it "ElectroSpaceX".
+
+My assigned task for this week in collaboration with Irklida, was to make a detailed research about the business. After communicating with our friend Mario whose family owns the business, I got a clearer vision on how we could represent it in a web application. 
+
+***
 #### Week 1
 The first week consists of selecting the group members, electing the team leader and also discussing about the project's topic.
 * As a team leader we decided Kevin Mamaj. 
 * Then we shared various ideas about the topic that we are going to work on during the whole process of the project. Among different ideas we decided to do a web application about an electronic shop that is in the ownership of our group friend. 
-<br/>As a result the project will be effective and will fulfill the needs of a real business that operates in Albania. The software will resemble an e-commerce and management system, easy to use and effective in completing its tasks.
-* We opened a Whatsapp group and a Discord channel to keep in touch about the continuity of the project and communicate.
+As a result the project will be effective and will fulfill the needs of a real business that operates in Albania. The software will resemble an e-commerce and management system, easy to use and effective in completing its tasks.
+* We opened a WhatsApp group and a Discord channel to keep in touch about the continuity of the project and communicate.
 
 
 ***
