@@ -24,3 +24,22 @@ Some of the actions performed as a repo master were:
 * Create, edit, delete labels
 * Edit a repository's description
 * Manage topics, etc.
+
+
+
+# **Week 3**
+
+On the 3rd week I worked with sketches and prototypes of the project where I had to design sometimes by hand and sometimes by PC designing apps about how the website will look/ appear to different users such as the 
+* clients
+* admin 
+* economist, etc.
+
+I tried to sketch by imagining for example:
+
+* what to put on header
+* where & how to design the website logo/ name
+* type and content of navigation menu
+* the main content/ how will appear the product
+* the description box of products, quantity, price, color, etc.
+* part of client feedbacks/reviews
+* content on footer/ social media links etc.
