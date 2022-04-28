@@ -27,7 +27,9 @@ Some of the actions performed as a repo master were:
 
 
 
+
 # **Week 3**
+
 
 On the 3rd week I worked with sketches and prototypes of the project where I had to design sometimes by hand and sometimes by PC designing apps about how the website will look/ appear to different users such as the 
 * clients
