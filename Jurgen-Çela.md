@@ -4,3 +4,19 @@ During the first week we worked on the main objectives such choosing the group m
 First, the chosen leader was Kevin Mamaj.
 Then we presented several thoughts regarding the issue that we are going to work on throughout the complete course of the project. Among many ideas we opted to construct a web application about an electrical business that is in the control of our group mate. As a consequence the project will be effective and will suit the demands of a genuine company that operates in Albania. The program would resemble an e-commerce and management system, simple to use and efficient in accomplishing its responsibilities.
 As communication methods we discussed and agreed to operate in social platforms such as WhatsApp and Discord.
+
+
+
+
+# **Week 2**
+
+During week 2 I was assigned the role of repo master. So my duty was "taking care" of group roles in git and also checking the materials that team members were posting. If there were mistakes or something was missing, if the information was accurate or needed improvement etc. Everyone was responsible for their part of the job and each of them performed very well on their specific tasks. Some of the actions performed as a repo master were:
+
+Open issues
+Close issues they opened themselves
+Reopen issues they closed themselves
+View published releases
+Edit wikis in private repositories
+Create, edit, delete labels
+Edit a repository's description
+Manage topics, etc.
