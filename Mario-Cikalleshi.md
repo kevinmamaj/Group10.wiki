@@ -1,4 +1,9 @@
+### Week 4
+This week we started by doing our first meeting at google meeting application. We discussed about the tasks that we were assigned the previous week and our leader divided the new tasks for us. My task for this week was to finish the database tables. I had this task together with Kevin Mamaj so in the code we have worked together.   
+   
+In total we did 11 tables which are: users, reviews, products, category, role, orders, brand, employees, Wishlist, cart, addresses. The editor that I used for database creation was PhpMyAdmin because we will do the backend code in Php. I have published in the Github repository the relational schema, tables and the Sql code. As it is still the early stages of our work, there is still things to be added in the coming weeks.
 
+***
 
 ### Week 3
 This week we had several meetings in google meeting and Epoka Canteen. We discussed along with the other members of the group about the progress that each of us have made with the tasks we are given.    
