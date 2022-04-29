@@ -1,3 +1,14 @@
+### Week 4
+This week started by doing a google meeting where we discussed our work so far and what tasks to do during the week.   
+   
+My task for this week together with Gejsi Dervishi was to finalize use scenarios, use case tables and use case diagrams. I did some of the use scenarios where in total are 26 scenarios. Real-life examples of how our system can be used were supplied in the use scenarios together with brief descriptions.    
+   
+Then the other task was creating the use case tables where in total 20 Use case tables, each having the respective summary, dependency, actors, preconditions, description of the main sequence, description of the alternative sequence, non functional requirements and postconditions. All possible cases were laid out in well-organized tables.   
+   
+Every detail was discussed with the group in order to not be any overlapping. 
+
+***
+
 ### Week 3
 Several meetings were held this week in Epoka canteen also in google meeting. We have been discussing about the flow of work for each group member and in overall terms everything is going alright. At the beginning of the week our leader divided the tasks for every member.    
    
