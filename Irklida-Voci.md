@@ -3,7 +3,9 @@ This week started by doing a google meeting where we discussed our work so far a
    
 My task for this week together with Gejsi Dervishi was to finalize use scenarios, use case tables and use case diagrams. I did some of the use scenarios where in total are 26 scenarios. Real-life examples of how our system can be used were supplied in the use scenarios together with brief descriptions.    
    
-Then the other task was creating the use case tables where in total 20 Use case tables, each having the respective summary, dependency, actors, preconditions, description of the main sequence, description of the alternative sequence, non functional requirements and postconditions. All possible cases were laid out in well-organized tables.   
+Then the other task was creating the use case tables where in total 20 Use case tables, each having the respective summary, dependency, actors, preconditions, description of the main sequence, description of the alternative sequence, non functional requirements and postconditions. All possible cases were laid out in well-organized tables.    
+   
+Also another task that I did was the general use case which is uploaded in the diagrams folder.
    
 Every detail was discussed with the group in order to not be any overlapping. 
 
