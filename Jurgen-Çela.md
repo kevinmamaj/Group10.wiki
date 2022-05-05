@@ -1,3 +1,26 @@
+# **Week 5**
+In week 5 I have worked mainly with building Swimlane diagrams. 
+
+I have worked on Drawio diagrams app to build different schemes which are exported as png and xml files. On this app I worked on:
+
+* admin action on categories
+* admin action on product management
+* admin action on user, employee, economist roles management
+* admin action on order approval, etc.
+
+
+# **Week 4**
+During week 4 me and team mate Fatbardha worked together with the Figma application/ website to design and built the images that are going to be used on the website for:
+
+* product images
+* website logo
+* icons symbols/ logos
+* user/ admin/ economist/ employee symbols/ logos/ images
+* social media account links located in the footer section
+* other different buttons & images/ logos on the website
+
+
+
 # **Week 3**
 
 
