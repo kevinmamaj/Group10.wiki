@@ -1,4 +1,16 @@
 
+***
+
+#### Week 5
+The fifth week was quite intensive for our group, since we had to deal with different types of diagrams.
+
+In collaboration with Kevin Mamaj, we worked on state diagrams, which are crucial for the continuation of a proper project. State diagrams denote the behavior of the system, how it makes a transition from one state to another. 
+
+A state diagram consists of the state name, the state transition, event and action.
+We created a state diagram for the client interface and the economist interface. We also created state diagrams about the administrator actions, such as actions on users, products, categories and orders. 
+** You can find them at our github repository Group10/Diagram/StateDiagrams folder.
+
+
 
 ***
 #### Week 4
