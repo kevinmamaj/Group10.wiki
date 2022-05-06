@@ -1,3 +1,7 @@
+### Week 5
+This week we started by doing several meetings with our group and we did reviews for our previous week works. Our leader divided the group into subgroups in order to work efficiently. My task for this week was to start with collaboration diagrams. The diagrams were successfully uploaded to the Github repository. I did some collaboration diagrams and I will finish the other diagrams in the other weeks. Other week is midterm week so is a free week for us in project. 
+***
+
 ### Week 4
 This week we started by doing our first meeting at google meeting application. We discussed about the tasks that we were assigned the previous week and our leader divided the new tasks for us. My task for this week was to finish the database tables. I had this task together with Kevin Mamaj so in the code we have worked together.   
    
