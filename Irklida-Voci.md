@@ -1,3 +1,8 @@
+### Week 7
+This week we had Midterms and no progress was made on this week regarding the software project.
+
+***
+
 ### Week 5
 In 5th week we had done several meetings with the group members and in general terms we have worked on diagrams. We divided the group on 3 subgroups with 2 persons each. The diagrams that were worked were: Activity, State, SwimLane and  Collaboration diagrams. This week my work was done with Fatbardha Shahollari and our task was to create Activity diagrams.    
 We started by doing a small research on these diagrams and also by viewing some activity diagrams from previous years. We had been communicating with each other about our flow of work. My minitask was to create Admin and some Client diagrams. For product, orders, users and categories I have created activity diagrams as CRUD operations. Our work was done with the draw.io platform. In total there are 12 Activity diagrams.   
