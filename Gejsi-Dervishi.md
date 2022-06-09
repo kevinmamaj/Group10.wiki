@@ -1,8 +1,16 @@
 
 ***
 
-#### Week 8
+#### Week 9
 
+***
+
+#### Week 8
+During the 8th week we shared opinions and took responsibilities about the tasks we could fulfill. Tasks were related to DFD diagrams, sequence diagrams, back-end coding and completion of Figma design.
+
+My job was to start designing sequential diagrams along with my group colleague Jurgen Cela. This task required studying lectures and doing some research on how to implement sequence diagrams. I started studying the Client use-case and transforming those requirements into sequence diagram. A sequence diagram consists of a group of objects and the messages exchanged among them. 
+
+Some of the sequence diagrams for the Client were related to the SignUp and LogIn operations, customer profile information modification. You may find them at the Github repository under Group10/Diagrams/SequenceDiagrams folder.
 
 ***
 
