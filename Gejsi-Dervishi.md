@@ -1,3 +1,11 @@
+#### Week 10
+During this week and the proceeding weeks, the main focus will be on working with the code. Our leader divided the tasks related to our skills and capabilities. Till now CRUD operations and the database part is completed. On the other hand, we have completed the majority of the UML diagram types, such as Use-case, Activity, State, Swimlane, Sequence, Collaboration, DFD diagram and Relational schema.
+
+My task for this week was to build a component diagram, which is a physical diagram that shows how the components of a system are related to each other. Components can be executable components, libraries or application components. 
+After the completion of the back-end part of the program, this Diagram will be accurate and in its final design.
+
+I also took care of some minor improvements on the Requirement document, related to the product description and some non-functional requirements.
+Everything will be posted in its final condition, ready for the presentation week. 
 
 ***
 
