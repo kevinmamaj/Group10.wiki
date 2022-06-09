@@ -1,6 +1,26 @@
 
 ***
 
+#### Week 8
+
+
+***
+
+#### Week 7
+This week we had Midterms and no progress was made on this week regarding the software project.
+
+***
+
+#### Week 6
+During the sixth week, we did several meetings related to the continuation of the project. Our leader did an evaluation of the progress made, and then separated the tasks which were mainly focused on UML diagrams. 
+
+I also worked on some state diagrams which were left uncompleted and with doubt about their accuracy. I worked on the client state diagram, which included all the tasks that a client could do in its interface. Starting from the profile information editing, to searching for products, reviewing them, purchasing them, and making orders. Each of these tasks is represented as a transition of states in the system. 
+
+After reviewing the state diagrams, then they were ready for the final upload. You may find them at the Github repository under Group10/Diagrams/StateDiagrams folder.
+
+
+***
+
 #### Week 5
 The fifth week was quite intensive for our group, since we had to deal with different types of diagrams.
 
