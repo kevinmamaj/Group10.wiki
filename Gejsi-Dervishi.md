@@ -2,6 +2,12 @@
 ***
 
 #### Week 9
+The 9th week consists of a continuation of the work we initiated last week. Since our project is composed of three main actors or interfaces, as a result the sequence diagrams are a lot in number according to the messages exchanged among objects. 
+
+I worked on customer, economist and admin sequence diagrams along with my colleague Jurgen. The admin operations are expressed into 4 sequence diagrams, for example "AdminManageCategory", "AdminManageProduct", "AdminManageOrder" and "AdminManageUser". While for the customer we added also 2 sequence diagrams, which expresses the way the customer manages wish list operations and shopping cart operations. We also added a sequence diagram for the economist scenarios.
+
+You may find them at the Github repository under Group10/Diagrams/SequenceDiagrams folder.
+
 
 ***
 
