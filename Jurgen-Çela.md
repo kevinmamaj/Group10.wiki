@@ -1,5 +1,32 @@
+# **Week 10**
+During week 10 I have done tasks related with coding, specifically front-end coding. As a team we distributed the work for this week and I am responsible for the part which will be seen and navigated by the user/ client.
+It’s about making sure the visual aspects of a website are functional and ensure there aren't any mistakes on design, text appearing type and place, menu way of opening, header/ footer buttons, links and socials and more.
+I'm more focused on what the user sees when they visit a website or app. 
+And, I want to make sure the site is easy to interact with while also running smoothly.
+
+
+# **Week 9**
+Still continued with the sequence diagrams for the customer and economist during week 9. 
+I have worked on diagrams which are directly connected with:
+
+* Customer manage shopping cart
+* Customer manage wish list
+* Customer profile information
+* Customer register
+* Economist operation, etc.
+
+# **Week 8**
+On the 8th week I was assigned to work on sequence related tasks. Unified Modeling Language diagram that illustrates the sequence of messages between objects in an interaction. A sequence diagram consists of a group of objects that are represented by lifelines, and the messages that they exchange over time during the interaction. 
+
+I have worked on severa diagrams such as:
+
+* Admin manage category
+* Admin manage order
+* Admin manage product
+* Admin manage users
+
 # **Week 7**
-Midterms week
+Midterms week.
 
 # **Week 6**
 My tasks related with week 6 were still connected with the swimlane diagrams om the draw.io platform. This week I have worked on diagrams which describe the client-server-database relation and how the information passes thru and how the communication between these is established while the user is navigating or taking action on the website.
