@@ -9,6 +9,14 @@ This week also I searched some ways of developing the Figma prototype into code.
 This week we had Midterms and no progress was made on this week regarding the software project.
 
 ***
+### Week 6
+During the sixth week, we did several meetings related to the continuation of the project. Our leader did an evaluation of the progress made, and then separated the tasks which were mainly focused on UML diagrams.
+
+I also worked on some activity diagrams which were left uncompleted and with doubt about their accuracy. I also reviewed some of the diagrams that were made by other group members, like state diagrams and swimmlane diagrams.
+
+After reviewing the diagrams, then they were ready for the final upload. You may find them at the Github repository under Group10/Diagrams/ folder.
+
+***
 
 ### Week 5
 In 5th week we had done several meetings with the group members and in general terms we have worked on diagrams. We divided the group on 3 subgroups with 2 persons each. The diagrams that were worked were: Activity, State, SwimLane and  Collaboration diagrams. This week my work was done with Fatbardha Shahollari and our task was to create Activity diagrams.    
