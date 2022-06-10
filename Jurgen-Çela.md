@@ -1,7 +1,15 @@
 # **Week 10**
 During week 10 I have done tasks related with coding, specifically front-end coding. As a team we distributed the work for this week and I am responsible for the part which will be seen and navigated by the user/ client.
-It’s about making sure the visual aspects of a website are functional and ensure there aren't any mistakes on design, text appearing type and place, menu way of opening, header/ footer buttons, links and socials and more.
-I'm more focused on what the user sees when they visit a website or app. 
+It’s about making sure:
+
+* the visual aspects of a website are functional
+* ensure there aren't any mistakes on design
+* text appearing type and place
+* menu navigating way
+* header/ footer buttons
+* links and socials, etc.
+
+I'm more focused on what the user sees when they visit a website. 
 And, I want to make sure the site is easy to interact with while also running smoothly.
 
 
