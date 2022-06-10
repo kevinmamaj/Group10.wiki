@@ -1,3 +1,11 @@
+# **Week 6**
+My tasks related with week 6 were still connected with the swimlane diagrams om the draw.io platform. This week I have worked on diagrams which describe the client-server-database relation and how the information passes thru and how the communication between these is established while the user is navigating or taking action on the website.
+
+I have worked on:
+* Client adding product reviews
+* Client login activity, etc.
+
+
 # **Week 5**
 In week 5 I have worked mainly with building Swimlane diagrams. 
 
