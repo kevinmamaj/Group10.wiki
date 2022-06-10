@@ -1,3 +1,10 @@
+### Week 8
+On this week of the project we addressed the broad plan for the project's second half. It was decided that we would primarily focus on the coding portion of the project, with one or two team members working on documentation modifications as needed.
+My work for this week was to view all the diagrams that we have made and do some modifications if there were needed. The next task that I did was to do the DFD Level 0 diagram. 
+This week also I searched some ways of developing the Figma prototype into code. It doesn't have an option that delivers all code but in some way we can manage that.
+
+***
+
 ### Week 7
 This week we had Midterms and no progress was made on this week regarding the software project.
 
