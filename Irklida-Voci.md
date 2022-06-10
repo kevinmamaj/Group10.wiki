@@ -1,3 +1,16 @@
+### Week 10
+During this week and the proceeding weeks, the main focus will be on working with the code. Our leader divided the tasks related to our skills and capabilities.  On the other hand, the Interaction and Behavioral diagrams are completed successfully. Till now we have completed Requirements, UseCase, Activity, Swimlane, State, Sequence, Collaboration, DFD, Relational Schema. 
+This week I have continued with the backend part of the project. I have worked together with Mario Cikalleshi and till now we have completed the Admin functionalities and the client functionalities. It was a little bit hard for us but we managed to succeed on that.  
+
+***
+
+### Week 9
+The 9th week consists of a continuation of the work we initiated last week. This week I started working with the backend code together with Mario Cikalleshi. Also I have done the DFD diagram level 1 where I parted all the options in small options. 
+
+We have worked together in the backend code with the nodeJs platform. Till now we have completed the admin part with the CRUD operations for the products, categories, users, orders. Also the Admin dashboard is completed.
+
+***
+
 ### Week 8
 On this week of the project we addressed the broad plan for the project's second half. It was decided that we would primarily focus on the coding portion of the project, with one or two team members working on documentation modifications as needed.
 My work for this week was to view all the diagrams that we have made and do some modifications if there were needed. The next task that I did was to do the DFD Level 0 diagram. 
