@@ -1,3 +1,16 @@
+# Week 5
+
+We began the week by holding multiple meetings with our group and reviewing our previous week's work. In order to operate efficiently, our leader separated the group into subgroups. SwimLane, Activity, Collaboration, and State diagrams were created this week. Irklida Voci and I were assigned the duty of developing Activity diagrams this week. We began by doing some basic research on these diagrams and reviewing several activity diagrams from previous years. We were talking about how our work interacted with each other. My minitask was to create certain diagrams for the administrative team and some for the clients.
+I created activity diagrams for items, orders, users, and categories as part of CRUD operations. Our work was done on the draw.io platform. There are 12 Activity diagrams in all. We interacted with one other and participated in each other's work throughout the week.
+
+# Week 4
+
+We held online meetings throughout the fourth week. We discussed the status of our project and divided the duties that each team member needed to fulfill. We worked with the Figma application/website in partnership with Jurgen Cela to create and build the photos that will be used on the website for:
+1. product images
+2. website logo
+3. icons symbols/ logos
+4. user/ admin/ economist/ employee symbols/ logos/ images
+
 # Week 3
 
 This week, several meetings were held at Epoka's canteen area as well as via Google Meeting. We've been talking about the flow of work for each group member, and everything is going well so far. My third-week task was to report on our meeting on Google Meet. The following topics were discussed during the meeting: 1. Discuss the functional requirements that the software will meet.
