@@ -1,3 +1,7 @@
+# Week 7
+
+This week was midterms week and therefore we did make any further progress on the project.
+
 # Week 6
 
 During the sixth week, several talks discussing the project's continuation were held. Our boss evaluated the work that had been completed.
