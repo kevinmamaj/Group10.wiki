@@ -1,3 +1,9 @@
+# Week 6
+
+During the sixth week, several talks discussing the project's continuation were held. Our boss evaluated the work that had been completed.
+The goal for this week was to make the activity diagrams provided by other team members more extensive and detailed. I separated them, similar to how I created one or more activity diagrams to simplify one activity diagram.
+After being evaluated, the diagrams were ready for final posting. They can be found under the Github project's Group10/Diagrams/ subfolder
+
 # Week 5
 
 We began the week by holding multiple meetings with our group and reviewing our previous week's work. In order to operate efficiently, our leader separated the group into subgroups. SwimLane, Activity, Collaboration, and State diagrams were created this week. Irklida Voci and I were assigned the duty of developing Activity diagrams this week. We began by doing some basic research on these diagrams and reviewing several activity diagrams from previous years. We were talking about how our work interacted with each other. . Our work was done on the draw.io platform. There are 12 Activity diagrams in all. We interacted with one other and participated in each other's work throughout the week.
