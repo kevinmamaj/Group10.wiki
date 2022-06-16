@@ -74,7 +74,7 @@ My assignment for this week was to complete the non-functional requirements acco
 
 #### Week 2
 During the second week we made important decisions related to the progression of the project.
-* The web application will be developed using PHP scripting language as a back-end technology, JavaScript, Html and CSS as front-end technologies, and MySQL for the database.
+* The web application will be developed using NodeJS as a back-end technology, React as front-end, and MongoDB for the database.
 * We also made a discussion about the project's name and came into conclusion of naming it "ElectroSpaceX".
 
 My assigned task for this week in collaboration with Irklida, was to make a detailed research about the business. After communicating with our friend Mario whose family owns the business, I got a clearer vision on how we could represent it in a web application. 
