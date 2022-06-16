@@ -6,6 +6,8 @@ In this context, a class defines the methods and variables in an object, which i
 
 The remaining part still continues with the code related to some unfinished functions that were causing problems with button actions/ website functions on the user side.
 
+I had to make sure all of the REST API created are working correctly and everything was in tune with the database avoiding any unwanted errors and bugs.
+
 
 
 # **Week 9**
@@ -17,6 +19,7 @@ The code makes the browser communicate with databases, store, understand, and de
 
 
 # **Week 8**
+The team decided that we switch our framework. We decided to use React.js, React.js and MongoDB. So firstly I had to convert the MySQL database to MongoDB database.
 First of all, the abbreviation CRUD (Create, Read, Update, Delete) refers to the many operations that may be performed on stored data.
 
 My tasks related to the project for this 8th week were mainly coding with CRUD operations and I have performed actions like:
