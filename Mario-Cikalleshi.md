@@ -38,8 +38,8 @@ My week 6 activities were still based on the swimlane designs created on the dra
 
 _I've worked on the following projects:_
 
-* Login activities of clients, etc.
-* Clients can provide product reviews.
+* Login performance for the clients.
+* Reviews that clients will submit, etc.
 
 
 
