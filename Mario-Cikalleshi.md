@@ -29,7 +29,7 @@ My tasks related to the project for this 8th week were mainly coding with CRUD o
 
 
 # **Week 7**
-Midterms
+**Midterms**
 
 
 
