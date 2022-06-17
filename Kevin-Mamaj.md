@@ -6,7 +6,12 @@ The fifth week consists all about working on diagrams , such as activity diagram
 We created a state diagram for the client interface and the economist interface. We also created state diagram about the actions that admin takes upon users, orders, products and categories.  
 
 ***
-
+### Week 4
+This week, the group continued with the upcoming duties. We had several meetings in order to view the progress that each of us had.    
+For this week the group has finished user scenarios, use cases, use case tables, and database. My job was to finish the database with Mario Cikalleshi. Every detail was discussed with the group in order to not be any overlapping. 
+* Database has been posted in the diagrams/database folder. 
+* Another task that I did was the division of the group tasks for the other week. I divided the group into subgroups in order to work with specific diagrams. I think that our flow of work is going in a good way till now.
+***
 ### Week 3
 We have many Google Meetings and Epoka Canteen meetings this week. We talked with the other members of the group about how far each of us had progressed with the tasks we were given.
 * As a group leader I checked the work that were made by each of my group members and shared ideas about the work in the coming weeks.
