@@ -1,3 +1,8 @@
+
+### Week 7 
+This week we had Midterms and no progress was made on this week regarding the software project.
+
+***
 ### Week 5
 The fifth week consists all about working on diagrams , such as activity diagrams, state diagrams, collaboration diagrams and swimlane diagrams.
 
